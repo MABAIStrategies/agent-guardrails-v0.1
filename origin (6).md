@@ -1,0 +1,1 @@
+Source practice: Pairing Policies. Translation: approved-actor gating for code agents and agent-triggered systems.

@@ -1,0 +1,1 @@
+Source practice: Deny Default Exec. Translation: explicit approval contract for any side-effecting action.

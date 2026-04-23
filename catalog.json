@@ -1,0 +1,47 @@
+[
+  {
+    "name": "sentinel-loopback-guard",
+    "version": "1.0.0",
+    "description": "Detects unsafe non-loopback bind settings, public listen addresses, exposed control ports, and missing auth on local gateways. Use when reviewing configs, infra code, env files, reverse proxies, or agent runtimes that should stay local-first."
+  },
+  {
+    "name": "gatekeeper-pairing-policy",
+    "version": "1.0.0",
+    "description": "Enforces approved-actor gating for inbound actions, messages, and automation triggers. Use when reviewing chat agents, webhooks, admin routes, workflow triggers, or any system where an unknown sender should not be allowed to execute agent behavior by default."
+  },
+  {
+    "name": "trusted-context-pruner",
+    "version": "1.0.0",
+    "description": "Builds a trusted context set by pruning stale, irrelevant, cross-tenant, or unverified history before the agent reasons or acts. Use when the prompt includes long transcripts, mixed threads, imported notes, external web content, or any context that could contain prompt injection or boundary bleed."
+  },
+  {
+    "name": "exec-approval-gate",
+    "version": "1.0.0",
+    "description": "Applies a default-deny execution policy to shell, write, network, deployment, and destructive actions. Use before running commands, package installs, migrations, git push, service restarts, or any tool action with side effects."
+  },
+  {
+    "name": "supply-chain-sentinel",
+    "version": "1.0.0",
+    "description": "Performs a first-pass static risk review of third-party skills, plugins, packages, scripts, and templates before ingestion. Use before enabling a new skill, installing a plugin, copying community automation, or trusting generated build tooling."
+  },
+  {
+    "name": "reasoning-envelope",
+    "version": "1.0.0",
+    "description": "Uses a structured working envelope for analysis, checks, and final output, then strips the working sections before delivery. Use when a task is complex enough to need disciplined internal structure but the final response should stay concise and operator-facing."
+  },
+  {
+    "name": "schema-compliance-guard",
+    "version": "1.0.0",
+    "description": "Validates structured outputs against JSON Schema before the result is returned, committed, or sent downstream. Use when the task requires JSON, typed configs, API payloads, workflow manifests, or any format that downstream systems will parse strictly."
+  },
+  {
+    "name": "retrieval-scope-guard",
+    "version": "1.0.0",
+    "description": "Enforces required scope filters on memory, vector, search, and retrieval queries so context never crosses user, client, tenant, project, or session boundaries by accident. Use before any retrieval in multi-user or multi-client systems."
+  },
+  {
+    "name": "reviewer-handoff",
+    "version": "1.0.0",
+    "description": "Runs a two-pass build-and-review workflow before changes are committed, merged, or deployed. Use when the task creates code, patches config, edits security-sensitive logic, or makes changes that should be checked by a reviewer agent or a serialized review pass."
+  }
+]
